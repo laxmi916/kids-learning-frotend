@@ -26,8 +26,8 @@ function App() {
   const [mathScore, setMathScore] = useState(null);
   const [operation, setOperation] = useState("addition");
 
-  //const API_BASE = "https://kids-learning-backend-eryf.onrender.com";
-  const API_BASE = "https://kidsappbg.onrender.com"
+  const API_BASE = "https://kids-learning-backend-eryf.onrender.com";
+  //const API_BASE = "https://kidsappbg.onrender.com"
 
   const callAPI = async (endpoint, body) => {
     const res = await fetch(`${API_BASE}/${endpoint}`, {
