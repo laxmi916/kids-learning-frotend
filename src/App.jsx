@@ -415,8 +415,10 @@ function App() {
                     style={{
                       borderTop: "2px solid black",
                       marginTop: "4px",
+                      minWidth: "7ch", // ✅ minimum width
                       width: `${Math.max(num1.length, num2.length)}ch`, // dynamic width
-                      margin: "4px auto 0", // center under numbers
+                      marginLeft: "auto", // push underline to the right
+                      textAlign: "right", // align input inside
                     }}
                   >
                     <input
@@ -426,12 +428,12 @@ function App() {
                       style={{
                         padding: "6px",
                         fontSize: "18px",
-                        width: "7ch", 
+                        width: "100%", // match underline width
                         textAlign: "right",
                         border: "1px solid gray",
                         marginTop: "4px",
+                        boxSizing: "border-box", // so padding doesn't break width
                       }}
-                      disabled={mathScore !== null}
                     />
                   </div>
                 </div>
