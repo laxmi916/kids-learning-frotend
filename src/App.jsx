@@ -401,7 +401,7 @@ function App() {
                 </div>
       
                 {/* Right: Math problem */}
-                <div style={{ flex: 1, textAlign: "center", fontSize: "20px", lineHeight: "1.6" }}>
+                <div style={{ flex: 1, textAlign: "right", width: "7ch", fontSize: "20px", lineHeight: "1.6" }}>
                   <div>{num1}</div>
                   <div>
                     {p.question.includes("+") && "+"}
@@ -425,9 +425,9 @@ function App() {
                       onChange={(e) => handleMathAnswerChange(idx, e.target.value)}
                       style={{
                         padding: "6px",
-                        width: "100%",
                         fontSize: "18px",
-                        textAlign: "center",
+                        width: "7ch", 
+                        textAlign: "right",
                         border: "1px solid gray",
                         marginTop: "4px",
                       }}
